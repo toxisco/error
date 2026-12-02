@@ -1,0 +1,4 @@
+{
+  "payload": "eyJ0b29sSWQiOiJwbDA5LW9yZGVycy1jbG9zZXIiLCJsaWNlbnNlSWQiOiIxODhmZTAxOC02ZjA5LTQ1YjAtOTU2Mi02NzFkMWMyOTM2ZTQiLCJlbmFibGVkIjp0cnVlfQ==",
+  "signature": "qn68GRqI5t+iFq7+sIwQEwi3PkeHMpJ4yRbxAPzd6g38vjEROrpCV5CAP0bPzIXHc+LhXKaASFOx3zt4t2RpvQ=="
+}
